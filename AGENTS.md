@@ -14,3 +14,7 @@ The app must target **Windows, Linux, and macOS**. Verify changes work across al
 dotnet build
 dotnet run --project InvoiceIssuer.Client
 ```
+
+## Maintaining this file
+
+Periodically review this file and suggest important information that should be added (e.g., conventions, constraints, domain knowledge discovered during the session). Always ask the user for confirmation before adding anything.
